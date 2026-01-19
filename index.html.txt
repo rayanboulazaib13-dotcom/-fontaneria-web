@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Fontanería | Servicios Profesionales en España</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+    --azul: #0a74da;
+    --azul-oscuro: #054a91;
+    --gris: #f5f7fa;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--gris);
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, var(--azul), var(--azul-oscuro));
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: white;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--azul);
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+    background: url("https://images.unsplash.com/photo-1581578731548-c64695cc6952") center/cover;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* BOTONES */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 25px;
+    background: var(--azul);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: var(--azul-oscuro);
+}
+
+.btn-youtube {
+    background: #ff0000;
+}
+
+.btn-youtube:hover {
+    background: #cc0000;
+}
+
+/* SECCIONES */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+/* SERVICIOS */
+.servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card h4 {
+    color: var(--azul);
+}
+
+/* CONTACTO */
+.contacto {
+    background: var(--azul);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #bbb;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Fontanería</h1>
+    <p>Servicios de fontanería profesional en España · 24h</p>
+</header>
+
+<nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="hero">
+    <h2>Fontaneros expertos, rápidos y garantizados</h2>
+    <p>Reparaciones · Desatascos · Instalaciones</p>
+
+    <a href="https://www.youtube.com" target="_blank" class="btn btn-youtube">
+        ▶ YouTube
+    </a>
+</div>
+
+<section id="servicios">
+    <h3>Nuestros Servicios</h3>
+
+    <div class="servicios">
+        <div class="card">
+            <h4>🚰 Reparación de fugas</h4>
+            <p>Solucionamos fugas de agua de forma rápida y eficaz.</p>
+        </div>
+
+        <div class="card">
+            <h4>🛠️ Instalaciones</h4>
+            <p>Grifos, sanitarios, termos eléctricos y tuberías.</p>
+        </div>
+
+        <div class="card">
+            <h4>🌀 Desatascos</h4>
+            <p>Desatascos de WC, fregaderos y bajantes.</p>
+        </div>
+    </div>
+</section>
+
+<section id="nosotros">
+    <h3>Sobre Nosotros</h3>
+    <p style="text-align:center; font-size:18px;">
+        Somos fontaneros profesionales con experiencia en toda España,
+        ofreciendo un servicio honesto, rápido y con garantía.
+    </p>
+</section>
+
+<div class="contacto" id="contacto">
+    <h3>Contacto</h3>
+    <p>📞 Teléfono: +34 600 123 456</p>
+    <p>📍 Servicio en toda España</p>
+</div>
+
+<footer>
+    © 2026 Fontanería · Todos los derechos reservados
+</footer>
+
+</body>
+</html>
